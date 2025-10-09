@@ -14,11 +14,11 @@ This project implements a simple Ride Sharing System demonstrating OOP principle
 
 ### C++ (VS Code)
 1. Clone repo:
-   git clone https://github.com/echauhan38518/MSCS632_Assignment5
+   git clone https://github.com/echauhan38518/MSCS632_Assignment5.git
 2. Open in VS Code and compile
     g++ ride_sharing.cpp -o rideshare
     ./rideshare
 ### Smalltalk
-Use the online compiler
-https://www.jdoodle.com/execute-smalltalk-online
-copy the code and execute.
+1. Use the online compiler
+   https://www.jdoodle.com/execute-smalltalk-online
+2. Copy the code and execute.
